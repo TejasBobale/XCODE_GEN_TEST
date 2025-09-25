@@ -1,0 +1,32 @@
+name: XCODE_GEN_TEST
+options:
+    bundleIdPrefix: com.yourcompany
+
+targets:
+    XCODE_GEN_TEST:
+        type: application
+        platform: iOS
+        deploymentTarget: "15.0"
+        sources: [XCODE_GEN_TEST]
+        resources: [XCODE_GEN_TEST/Assets.xcassets, XCODE_GEN_TEST/Main.storyboard]
+        settings:
+            BASE_SDK: iphoneos
+            INFOPLIST_FILE: XCODE_GEN_TEST/Info.plist
+            PRODUCT_BUNDLE_IDENTIFIER: com.yourcompany.mainapp
+            ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS: first
+
+    
+    Second:
+        type: application
+        platform: iOS
+        deploymentTarget: "15.0"
+        sources: [XCODE_GEN_TEST]
+        resources: [XCODE_GEN_TEST/Assets.xcassets, XCODE_GEN_TEST/Main.storyboard]
+        settings:
+            BASE_SDK: iphoneos
+            INFOPLIST_FILE: XCODE_GEN_TEST/Info.plist
+            PRODUCT_BUNDLE_IDENTIFIER: com.yourcompany.secondapp
+            ASSETCATALOG_COMPILER_APPICON_NAME: secondAppIcon
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS: second
+
